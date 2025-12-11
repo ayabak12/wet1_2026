@@ -1,3 +1,0 @@
-repository='https://github.com/jamalabo1/technion-utils.git'
-module=''
-tag='origin'

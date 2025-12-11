@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/techsystem26a1.dir/main.cpp.o -o techsystem26a1  libwet1_lib.a 

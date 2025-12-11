@@ -1,3 +1,0 @@
-C:/Users/ayaba/CLionProjects/wet1/wet1_2026/cmake-build-debug/CMakeFiles/wet1_2026.dir
-C:/Users/ayaba/CLionProjects/wet1/wet1_2026/cmake-build-debug/CMakeFiles/edit_cache.dir
-C:/Users/ayaba/CLionProjects/wet1/wet1_2026/cmake-build-debug/CMakeFiles/rebuild_cache.dir
