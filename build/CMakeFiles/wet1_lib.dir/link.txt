@@ -1,0 +1,2 @@
+/usr/bin/ar qc libwet1_lib.a CMakeFiles/wet1_lib.dir/Techsystem26a1.cpp.o
+/usr/bin/ranlib libwet1_lib.a

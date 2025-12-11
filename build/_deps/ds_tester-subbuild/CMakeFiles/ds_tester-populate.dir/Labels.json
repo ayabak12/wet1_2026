@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/CMakeFiles/ds_tester-populate"
+		},
+		{
+			"file" : "/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/CMakeFiles/ds_tester-populate.rule"
+		},
+		{
+			"file" : "/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/CMakeFiles/ds_tester-populate-complete.rule"
+		},
+		{
+			"file" : "/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-build.rule"
+		},
+		{
+			"file" : "/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-configure.rule"
+		},
+		{
+			"file" : "/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-download.rule"
+		},
+		{
+			"file" : "/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-install.rule"
+		},
+		{
+			"file" : "/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-mkdir.rule"
+		},
+		{
+			"file" : "/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-patch.rule"
+		},
+		{
+			"file" : "/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-test.rule"
+		},
+		{
+			"file" : "/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"ds_tester-populate"
+		],
+		"name" : "ds_tester-populate"
+	}
+}

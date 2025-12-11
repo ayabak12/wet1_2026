@@ -1,0 +1,14 @@
+# Target labels
+ ds_tester-populate
+# Source files and their labels
+/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/CMakeFiles/ds_tester-populate
+/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/CMakeFiles/ds_tester-populate.rule
+/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/CMakeFiles/ds_tester-populate-complete.rule
+/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-build.rule
+/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-configure.rule
+/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-download.rule
+/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-install.rule
+/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-mkdir.rule
+/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-patch.rule
+/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-test.rule
+/mnt/c/Users/ayaba/CLionProjects/wet1/wet1_2026/build/_deps/ds_tester-subbuild/ds_tester-populate-prefix/src/ds_tester-populate-stamp/ds_tester-populate-update.rule
